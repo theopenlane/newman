@@ -12,7 +12,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/theopenlane/httpsling v0.3.0
 	github.com/vanng822/go-premailer v1.38.0
-	github.com/yuin/goldmark/v2 v2.1.16
+	github.com/yuin/goldmark/v2 v2.2.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.314.0
 )
